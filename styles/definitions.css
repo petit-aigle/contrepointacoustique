@@ -1,0 +1,121 @@
+.definition-trigger {
+  appearance: none;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+}
+
+.definition-trigger:enabled {
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+.definition-trigger[aria-expanded="true"] {
+  text-decoration-style: solid;
+}
+
+.definition-popup {
+  --definition-border: #d5d5d0;
+  position: fixed;
+  z-index: 140;
+  display: flex;
+  flex-direction: column;
+  width: min(31rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - var(--navbar-height, 4rem) - 2rem);
+  padding: 1.4rem;
+  border: 1px solid var(--definition-border);
+  border-radius: 3px;
+  background: var(--surface-light);
+  color: var(--text-dark);
+  box-shadow: 0 8px 28px #00000012;
+  font: 1rem / 1.65 var(--font-body);
+  text-align: left;
+}
+
+.definition-popup[hidden] {
+  display: none;
+}
+
+.definition-popup__body {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.definition-popup__body p {
+  margin: 0 0 1rem;
+}
+
+.definition-popup__body p:last-child {
+  margin-bottom: 0;
+}
+
+.definition-popup__body ul,
+.definition-popup__body ol {
+  padding-left: 1.3rem;
+  margin: 0 0 1rem;
+}
+
+.definition-popup__body li {
+  padding-left: 0.2rem;
+  margin-bottom: 0.7rem;
+}
+
+.definition-popup__body strong {
+  font-weight: 600;
+}
+
+.definition-popup[data-side]::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--surface-light);
+  transform: rotate(45deg);
+}
+
+.definition-popup[data-side="left"]::before {
+  top: var(--definition-arrow-y);
+  right: -6px;
+  border-top: 1px solid var(--definition-border);
+  border-right: 1px solid var(--definition-border);
+}
+
+.definition-popup[data-side="right"]::before {
+  top: var(--definition-arrow-y);
+  left: -6px;
+  border-left: 1px solid var(--definition-border);
+  border-bottom: 1px solid var(--definition-border);
+}
+
+.definition-popup[data-side="above"]::before {
+  bottom: -6px;
+  left: var(--definition-arrow-x);
+  border-right: 1px solid var(--definition-border);
+  border-bottom: 1px solid var(--definition-border);
+}
+
+.definition-popup[data-side="below"]::before {
+  top: -6px;
+  left: var(--definition-arrow-x);
+  border-top: 1px solid var(--definition-border);
+  border-left: 1px solid var(--definition-border);
+}
+
+@media (max-width: 600px) {
+  .definition-popup {
+    padding: 1.15rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .definition-trigger {
+    min-height: 44px;
+  }
+}

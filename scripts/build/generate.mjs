@@ -7,6 +7,7 @@ import { renderMetadata } from "../render/metadata.js";
 import { renderNavbar } from "../render/navbar.js";
 import { prepareResponsiveMedia } from "./responsive-media.mjs";
 import { renderRows } from "../render/rows.js";
+import { renderDefinitions } from "../render/definitions.js";
 
 const root = new URL("../../", import.meta.url);
 const template = await readFile(
@@ -98,6 +99,7 @@ for (const [language, path] of Object.entries(LANGUAGE_PATHS)) {
   document.querySelector("main").append(...sections);
   renderRows(sections, siteContent.rows);
   linkContactValues();
+  renderDefinitions(siteContent.definitions);
   const html = `<!doctype html>\n${document.documentElement.outerHTML}\n`;
   await saveGeneratedFile(`${path.slice(1)}index.html`, html);
 }

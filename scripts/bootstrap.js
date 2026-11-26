@@ -16,6 +16,7 @@ import { createScrollHashSync } from "./scroll/hash-sync.js?v=20261013b";
 import { normalizePublicUrl } from "./state.js?v=20261013b";
 import { initializeAdaptiveTextCurve } from "./rows/text-curve.js?v=20261013d";
 import { initializeImageViewer } from "./media/image-viewer.js?v=20261013b";
+import { initializeDefinitions } from "./definitions/popovers.js?v=20261126";
 
 const refs = {
   navbar: document.querySelector("header.navbar"),
@@ -379,6 +380,7 @@ if (!normalizePublicUrl()) {
   initializeContent();
   bindEvents();
   initializeImageViewer();
+  initializeDefinitions();
   initializeAdaptiveTextCurve();
   observeNavbarHeight();
   scrollController.observeLayout([

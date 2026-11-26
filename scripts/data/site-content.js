@@ -378,7 +378,7 @@ export function getNavbarTargetForRowId(rowId) {
  *
  * @param {{lang: string}} currentState - Active language.
  * @param {object} translation - Reference translation for the requested language.
- * @returns {{language: string, meta: object, uiText: object, navbarItems: NavbarItem[], rows: SiteRow[]}} Localized site content ready for rendering.
+ * @returns {{language: string, meta: object, uiText: object, definitions: object, navbarItems: NavbarItem[], rows: SiteRow[]}} Localized site content ready for rendering.
  * @sideEffects None.
  */
 export function getSiteContent(currentState, translation) {
@@ -412,6 +412,7 @@ export function getSiteContent(currentState, translation) {
     language,
     meta: translation.meta,
     uiText,
+    definitions: translation.definitions || {},
     navbarItems,
     rows,
   };
