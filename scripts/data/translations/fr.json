@@ -169,5 +169,97 @@
     "speakerCornerZoom": "Détail d’angle du haut-parleur (zoom).",
     "speakerTop": "Speaker vue haute.",
     "deliveryTruck": "Camion de livraison Contrepoint acoustique."
+  },
+  "definitions": {
+    "source": {
+      "label": "Source ponctuelle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Une source ponctuelle est une source sonore idéale où tout le son part d’un seul point."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans une enceinte classique à plusieurs voies, le son sort de plusieurs haut-parleurs placés à des endroits différents : aigu, médium le cas échéant, grave. Leurs sons parcourent des distances légèrement différentes jusqu’à l’oreille et se mélangent imparfaitement, surtout autour des fréquences où ils se passent le relais (fréquences de coupure du filtre). D’une source ponctuelle, on attend :"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Une meilleure cohérence, attaques et timbres restitués d’un seul tenant."
+            },
+            {
+              "text": "Une image stéréo plus précise et plus stable, les instruments se localisent nettement entre les enceintes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Le haut-parleur large bande reproduit l’essentiel du spectre sans filtre. C’est l’approche la plus directe."
+        }
+      ]
+    },
+    "waves": {
+      "label": "Ondes stationnaires",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Un haut-parleur émet autant d’énergie vers l’arrière que vers l’avant. Dans une enceinte close ou bass-reflex, cette onde arrière est enfermée. Elle rebondit entre les parois."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cela pose trois problèmes :"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "lead": "L’énergie ressort par la membrane.",
+              "text": "La membrane en question est assez transparente acoustiquement, donc l’énergie piégée repasse à travers et se mélange au son direct, avec un léger retard."
+            },
+            {
+              "lead": "Les parois vibrent.",
+              "text": "Elles rayonnent à leur tour."
+            },
+            {
+              "lead": "Le son se colore.",
+              "text": "On obtient des pics et des creux dans la réponse, une traîne après les attaques et ce fameux « son de boîte » surtout dans les voix."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Le baffle plan règle le problème à la racine. Sans coffret, il n’y a pas de cavité, pas d’énergie stockée qui revient par la membrane et pas de ressort d’air qui contraint le haut-parleur."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est la raison de la réputation des baffles plans : un médium ouvert, aéré, sans coloration de boîte. Les larges bandes à haut rendement comme le nôtre sont typiquement les haut-parleurs adaptés à cette technologie."
+        }
+      ]
+    },
+    "judd": {
+      "label": "Donald Judd",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Artiste et critique, Donald Judd (1928-1994) a redéfini la sculpture avec ses « objets spécifiques » : des formes simples et répétées, réalisées dans des matériaux industriels. Figure majeure du minimalisme, il a fondé la Chinati Foundation à Marfa au Texas."
+        }
+      ]
+    },
+    "dunn": {
+      "label": "Richard Dunn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Concepteur britannique, Richard Dunn (mort en 2019) fonde NVA (Nene Valley Audio) en 1982."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il y défend une approche radicalement minimaliste de l’amplification : le circuit le plus simple possible, des alimentations soignées et un signal aussi pur que possible. (Ses produits sont toujours commercialisés.)"
+        }
+      ]
+    }
   }
 }
